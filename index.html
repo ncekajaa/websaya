@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+    /* ====== GLOBAL ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #0f0f0f; /* Dark background */
+    color: #fff;          /* Font terang agar terlihat */
+}
+
+/* ====== JUDUL BERJALAN ====== */
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    padding: 10px 0;
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+    border-bottom: 2px solid #000000;
+}
+
+.marquee span {
+    display: inline-block;
+    animation: berjalan 8s linear infinite;
+}
+
+@keyframes berjalan {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* ====== TABLE STYLE ====== */
+table {
+    width: 70%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+table th {
+    background: #666;
+    color: #000;
+    padding: 12px 15px;
+    font-size: 18px;
+}
+
+table td {
+    padding: 10px 15px;
+    color: #010101; /* hitam */
+    border-bottom: 1px solid #ffffff;
+}
+
+tr:nth-child(even) {
+    background: #222;
+}
+
+tr:hover {
+    background: #666;
+    transition: 0.3s;
+
+}
+#contact h2 {
+    color: #fff;
+
+}
+.h5.text-muted.mb-3 {
+    color: #fff !important;
+}
+
+#contact .form-label {
+    color: #fff !important;
+}
+#contact {
+    background-color: #666 !important; /* abu */
+}
+.text-muted {
+    color: #fff !important; /* putih */
+}
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Ncekajaa</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://github.com/ncekajaa" rel="_blank">Link</a>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <section style="margin-top: 50px; background-color: #666; height: 100%;" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Teks (Kiri di desktop, atas di mobile) -->
+        <div class="col-md-6 order-2 order-md-1">
+          <div class="marquee"><span>HALLO, SAYA SULTON AL FARIZ</span></div>
+          <h2 class="h4 text-primary mb-3">Pelajar SMKN 1 Kragilan</h2>
+          <p class="lead">Saya adalah seorang siswa yang sedang mendalami dunia <strong>Web Development</strong>. Semangat belajar dan terus berkembang adalah prinsip saya.</p>
+        </div>
+
+        <!-- Gambar (Kanan di desktop, bawah di mobile) -->
+        <div class="col-md-6 order-1 order-md-2 mb-4 mb-md-0 text-center">
+          <img style="background-color: lightblue; border-radius: 50%;" src="xd.jpg" alt="Ilustrasi Web Developer" width="300px" height="300px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-3">Tentang Saya</h2>
+        <h3 class="h5 text-muted mb-3">
+         Saya Sulton dari Serang. Anak kelahiran 19 Agustus 2009.
+        </h3>
+
+        <p class="lead">
+          Sejak usia muda, saya memiliki ketertarikan dalam dunia teknologi, terutama di bidang <strong>web development</strong>. Saat ini saya sedang belajar dan mengembangkan kemampuan saya sebagai seorang programmer. Saya percaya bahwa dengan konsistensi dan semangat belajar yang tinggi, saya bisa mencapai tujuan dan berkontribusi di dunia digital.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<br><br><br>
+<section class="py-5 bg-light" id="contact">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-4">
+      <div class="col-lg-8">
+        <section id="contact">
+        <h2 class="fw-bold">Hubungi Saya</h2>
+        </section>
+        <p class="text-muted">Jika kamu ingin berdiskusi, bertanya, atau sekadar menyapa, silakan isi form di bawah ini.</p>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form>
+          <section id="contact">
+          <div class="mb-3">
+            <label for="name" class="form-label">Nama</label>
+            <input type="text" class="form-control" id="name" placeholder="Masukkan nama Anda">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Masukkan email Anda">
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Pesan</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Bootstrap Footer by Sulton -->
+<footer class="bg-dark text-white py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-2">&copy; 2025 <strong>Sulton</strong>. All rights reserved.</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="#" class="text-white text-decoration-none">Beranda</a>
+      <a href="#" class="text-white text-decoration-none">Tentang</a>
+      <a href="#" class="text-white text-decoration-none">Kontak</a>
+      <a href="#" class="text-white text-decoration-none">Privasi</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
