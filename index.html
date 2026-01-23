@@ -7,7 +7,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <style>
-    /* ====== GLOBAL ====== */
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -16,30 +16,58 @@ body {
     color: #fff;          /* Font terang agar terlihat */
 }
 
-/* ====== JUDUL BERJALAN ====== */
-.marquee {
-    width: 100%;
-    overflow: hidden;
-    white-space: nowrap;
-    box-sizing: border-box;
-    padding: 10px 0;
-    color: #fff;
-    font-size: 35px;
-    font-weight: bold;
-    border-bottom: 2px solid #000000;
+.navbar-brand {
+  margin left: 100px;
 }
 
-.marquee span {
-    display: inline-block;
-    animation: berjalan 8s linear infinite;
+.typing {
+  width: max-content;
+  font-family: monospace;
+  font-size: 32px;
+  color: #000;
 }
+
+.typing span {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #00c8ff;
+  width: 0;
+  animation: typing 4s steps(30, end) infinite,
+             blink 0.8s infinite;
+}
+
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  50% {
+    width: 100%;
+  }
+  70% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+@keyframes blink {
+  0%, 50%, 100% {
+    border-color: transparent;
+  }
+  25%, 75% {
+    border-color: #fff;
+  }
+}
+
+
 
 @keyframes berjalan {
     from { transform: translateX(100%); }
     to { transform: translateX(-100%); }
 }
 
-/* ====== TABLE STYLE ====== */
 table {
     width: 70%;
     margin: 30px auto;
@@ -59,7 +87,7 @@ table th {
 
 table td {
     padding: 10px 15px;
-    color: #010101; /* hitam */
+    color: #010101; 
     border-bottom: 1px solid #ffffff;
 }
 
@@ -84,10 +112,10 @@ tr:hover {
     color: #fff !important;
 }
 #contact {
-    background-color: #666 !important; /* abu */
+    background-color: #666 !important;
 }
 .text-muted {
-    color: #fff !important; /* putih */
+    color: #fff !important; 
 }
 
 
@@ -111,7 +139,7 @@ tr:hover {
             <a class="nav-link active" aria-current="page" href="#">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="https://github.com/ncekajaa" rel="_blank">Link</a>
+            <a class="nav-link" href="https://github.com/Aibyilannn" rel="_blank">Link</a>
           </li>
         </ul>
         <form class="d-flex mt-3" role="search">
@@ -128,7 +156,9 @@ tr:hover {
       <div class="row align-items-center">
         <!-- Teks (Kiri di desktop, atas di mobile) -->
         <div class="col-md-6 order-2 order-md-1">
-          <div class="marquee"><span>HALLO, SAYA SULTON AL FARIZ</span></div>
+          <div class="typing">
+            <span>HALLO, SAYA SULTON AL FARIZ</span>
+          </div>
           <h2 class="h4 text-primary mb-3">Pelajar SMKN 1 Kragilan</h2>
           <p class="lead">Saya adalah seorang siswa yang sedang mendalami dunia <strong>Web Development</strong>. Semangat belajar dan terus berkembang adalah prinsip saya.</p>
         </div>
